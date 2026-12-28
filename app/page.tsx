@@ -501,15 +501,10 @@ export default function Home() {
               <p className="mt-4 max-w-xl text-zinc-400 xl:text-lg">
                 B.Tech IT student building production full-stack and AI-powered web apps with React, Next.js, TypeScript, Node.js, PostgreSQL, and MongoDB.
               </p>
-              <div className="mt-8 flex flex-wrap gap-2">
+              <div className="mt-8 flex flex-wrap gap-3">
                 <Magnetic>
                   <a href="/Saksham_Yadav_Resume.pdf" target="_blank" rel="noreferrer" className={solid}>
                     Resume ↓
-                  </a>
-                </Magnetic>
-                <Magnetic>
-                  <a href="https://studyvault-olive.vercel.app/" target="_blank" rel="noreferrer" className={pill}>
-                    Latest: StudyVault ↗
                   </a>
                 </Magnetic>
                 <Magnetic>
