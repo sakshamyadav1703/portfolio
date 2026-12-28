@@ -14,7 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Saksham Yadav | Full-Stack Web Developer",
-  description: "Portfolio of Saksham Yadav, a full-stack web developer building with React, Node.js and MongoDB.",
+  description:
+    "Portfolio of Saksham Yadav, a full-stack web developer building AI-powered and real-time web applications with React, Next.js, TypeScript, Node.js, PostgreSQL, and MongoDB.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
